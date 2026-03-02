@@ -1290,7 +1290,7 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <h3>Scan Authorization</h3>
-          <p>One-click authorization. Confirm you have permission, then scan. No complicated verification hoops — just agree and go.</p>
+          <p>One-time account verification and authorization agreement at signup. After that, just send a target and scan — no repeated confirmations, ever.</p>
         </div>
 
         <div class="feature-card stagger-in">
@@ -1402,7 +1402,7 @@
             <div class="demo-msg sent">scan example.com</div>
             <div class="demo-msg received">
               Got it! Starting scan on <code>example.com</code><br><br>
-              Confirming authorization...
+              Authenticated...
             </div>
             <div class="demo-msg received">
               Scan complete! Here's your summary:<br><br>
@@ -1449,7 +1449,7 @@
           </button>
           <div class="faq-answer" role="region">
             <div class="faq-answer-inner">
-              PwnPal is a powerful security tool. Before your first scan, you simply confirm that you have authorization to test the target. That's it — one checkbox, no complicated verification process. You're responsible for ensuring you have permission. We don't police your targets, but by using PwnPal you agree that we're not liable for how you use it.
+              When you create your PwnPal account, you verify your identity and agree to our terms — confirming you'll only scan targets you're authorized to test. That one-time agreement covers all future scans. We won't ask again. You're responsible for what you scan, and by using PwnPal you agree we're not liable for how you use it.
             </div>
           </div>
         </div>
@@ -1477,7 +1477,7 @@
           </button>
           <div class="faq-answer" role="region">
             <div class="faq-answer-inner">
-              Simple — on your first scan, you check a box confirming you have permission to test the target. No DNS records, no file uploads, no hoops to jump through. Just agree and scan. Takes 2 seconds.
+              When you sign up, you verify your account and accept our authorization agreement once. After that, every scan is instant — just send your target and go. No repeated confirmations, no DNS records, no file uploads. One-time setup, unlimited scanning.
             </div>
           </div>
         </div>
@@ -1627,7 +1627,7 @@
     // ==========================================
     const terminalLines = [
       { text: '$ pwnpal scan example.com', classes: ['terminal-prompt'] },
-      { text: '[*] Confirming authorization... \u2713', classes: ['terminal-info'] },
+      { text: '[*] Authenticated... \u2713', classes: ['terminal-info'] },
       { text: '[*] Running port scan...', classes: ['terminal-info'] },
       { text: '    Found: 22/tcp (SSH), 80/tcp (HTTP), 443/tcp (HTTPS)', classes: ['terminal-dim'] },
       { text: '[*] Running vulnerability scan...', classes: ['terminal-info'] },

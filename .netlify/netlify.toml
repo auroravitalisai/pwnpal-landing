@@ -7,7 +7,7 @@ redirects = []
 [functions."*"]
 
 [build]
-publish = "/Users/narissara/Developer/pwnpal-landing"
+publish = "."
 publishOrigin = "default"
 
 [build.environment]
